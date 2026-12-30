@@ -9,23 +9,22 @@ I enjoy working with computers and I enjoy learning new things about them. There
 
 ## Education
 
-```ini
-[education]
-university = McNeese State University
-fields = Computer Science, Mathematical Sciences
+- **University**: McNeese State University
+- **Fields**: Computer Science, Mathematical Sciences
 
-[interests]
-graphics = Vulkan, OpenGL, Raymarching, Rasterization
-systems = C, C++, Rust, Linux
-```
+## Interests
+
+- **Graphics**: Vulkan, OpenGL, Raymarching, Rasterization
+- **Systems**: C, C++, Rust, Linux, Vulkan, OpenGL
+
 
 ## Projects
 
-- [Vulkan Raymarcher](https://github.com/HunterLiles/blossom) — Experimenting with SDF rendering.
-- [CPU Rasterizer](https://github.com/HunterLiles/software-renderer) — Exploring the graphics pipeline in software.
-- [SDF Undergraduate Research](https://github.com/daneboyd20001/SRPLightingEngine) — Research into signed-distance-field rendering and optimizations.
+- [Vulkan Raymarcher](https://github.com/HunterLiles/blossom) -- Experimenting with SDF rendering.
+- [CPU Rasterizer](https://github.com/HunterLiles/software-renderer) -- Exploring the graphics pipeline in software.
+- [SDF Undergraduate Research](https://github.com/daneboyd20001/SRPLightingEngine) -- Research into signed-distance-field rendering and optimizations.
 
 ## Experience
 
-- **ICPC** — Competitive programming participant
-- **Undergraduate Research** — SDF raymarching and rendering optimization
+- **ICPC** -- Competitive programming participant
+- **Undergraduate Research** -- SDF raymarching and rendering optimization
